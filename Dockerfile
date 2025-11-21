@@ -1,0 +1,6 @@
+FROM docker.n8n.io/n8nio/n8n
+
+ENV N8N_BASIC_AUTH_ACTIVE=true
+ENV N8N_BASIC_AUTH_USER=admin
+ENV N8N_BASIC_AUTH_PASSWORD=jas11jas11
+ENV WEBHOOK_TUNNEL_URL=https://mi-n8n.onrender.com
